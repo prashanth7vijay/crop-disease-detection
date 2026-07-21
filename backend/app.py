@@ -43,13 +43,22 @@ def create_app(config_object=None) -> Flask:
         logger.info("TESTING mode active — skipping ML model loading")
 
     from flask_cors import CORS
-
+    """
     CORS(
         app,
         origins=app.config["ALLOWED_ORIGINS"],
         supports_credentials=True,
         methods=["GET", "POST", "DELETE", "OPTIONS"],
         allow_headers=["Content-Type", "Authorization", "X-Request-Id"],
+    )
+    """
+    CORS(
+        app,
+        resources={
+            r"/api/*": {
+                "origins": "*"
+            }
+        }
     )
 
     _register_blueprints(app)
