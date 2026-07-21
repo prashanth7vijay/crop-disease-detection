@@ -1,0 +1,62 @@
+# =========================
+# Python
+# =========================
+**/venv/
+**/__pycache__/
+**/.pytest_cache/
+*.py[cod]
+*.pyo
+*.pyd
+.coverage
+.pytest_cache/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Uploads
+# =========================
+backend/uploads/
+
+# =========================
+# React / Node
+# =========================
+**/node_modules/
+**/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# ML
+# =========================
+ml-training/data/
+ml-training/eval_test/
+*.h5
+*.ckpt
+
+# =========================
+# Firebase Secrets
+# =========================
+backend/firebase/serviceAccountKey.json
+firebase-config/firebase.json

@@ -1,0 +1,31 @@
+{
+  "model_version": "efficientnetb0-plantvillage-v1.0.0",
+  "exported_at": "2026-07-14T19:13:07.663978+00:00",
+  "architecture": "EfficientNetB0 (transfer learning, ImageNet-pretrained)",
+  "framework": "tensorflow",
+  "tensorflow_version": "2.16.1",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "preprocessing": "tf.keras.applications.efficientnet.preprocess_input",
+  "num_classes": 38,
+  "model_file_size_bytes": 18438514,
+  "training_config": {
+    "phase1_epochs_configured": 15,
+    "phase1_learning_rate": 0.001,
+    "phase2_epochs_configured": 15,
+    "phase2_learning_rate": 1e-05,
+    "fine_tune_unfreeze_layers": 30,
+    "batch_size": 32,
+    "dropout_rate": 0.3,
+    "label_smoothing": 0.1,
+    "train_val_test_split": [
+      0.8,
+      0.1,
+      0.1
+    ]
+  },
+  "test_set_metrics": null
+}

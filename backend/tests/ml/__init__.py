@@ -1,0 +1,1 @@
+"""Pure-function tests for label decoding and preprocessing shape logic (no TensorFlow required)."""
